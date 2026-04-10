@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Keep models and data if small, otherwise ignore them.
+# Given Github's 100MB limit, 1MB data is fine to push for a portfolio.
+# If you prefer not to upload raw data, uncomment the line below:
+# data/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
